@@ -857,7 +857,7 @@ begin
 //        getBooleanExtra(StringToJString('StartedFromAlarmReceiver'), false);
     {$ENDIF}
 
-    FSingleSound := TSingleSound.Create(ThreadFactory);
+    FSingleSound := TSingleSound.Create;
     SetRingFileName(TState.RingName);
 
     SetTimerForm := nil;
